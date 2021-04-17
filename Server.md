@@ -6,3 +6,4 @@
 | OS | amazon linux 2 |
 | architecture | arm64 |
 | instance type | t4g.micro |
+| key | https://drive.google.com/open?id=109JChuGVb6JyOtq18zz5ZvYr5UGwFUvY |
